@@ -1,48 +1,45 @@
-# jonaienq Homebrew Tap
+# jonaienq/homebrew-tap
 
-Official [Homebrew](https://brew.sh/) tap for the **C23** zero-dependency CLI suite (`cfd`, `crg`, `cjq`, `cawk`, `cdu`).
+Homebrew tap for **[`agentic`](https://github.com/jonaienq/agentic)** — a unified **15-tool**, zero-runtime-dependency **C23** CLI toolkit.
 
-Prebuilt bottles/tarballs ship for **macOS arm64** (zero non-system dylibs) and **Linux x86_64 / arm64** (static `musl`), including shell completions (`bash`, `zsh`, `fish`) and man pages.
+Prebuilt tarballs ship for **macOS arm64** (zero non-system dylibs) and **Linux `x86_64` / `aarch64`** (static `musl` binaries).
 
-## Install via Homebrew
-
-```sh
-brew tap jonaienq/tap
-brew install cfd crg cjq cawk cdu agentic
-```
-
-Or install any formula directly:
+## Install with Homebrew
 
 ```sh
-brew install jonaienq/tap/cfd
-brew install jonaienq/tap/crg
-brew install jonaienq/tap/cjq
-brew install jonaienq/tap/cawk
-brew install jonaienq/tap/cdu
-brew install jonaienq/tap/agentic   # installs cyq, cflock, csd, cjsonl, ctypos, cwt
+brew install jonaienq/tap/agentic
 ```
+
+This installs all 15 binaries (`cfd`, `crg`, `cjq`, `cawk`, `cdu`, `cyq`, `cflock`, `csd`, `cjsonl`, `ctypos`, `cwt`, `csed`, `csort`, `cuniq`, `cwc`), man pages, and shell completions.
 
 ## Quick Install (`curl | sh`, macOS & Linux)
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/jonaienq/cfd/main/install.sh | sh
-curl -fsSL https://raw.githubusercontent.com/jonaienq/crg/main/install.sh | sh
-curl -fsSL https://raw.githubusercontent.com/jonaienq/cjq/main/install.sh | sh
-curl -fsSL https://raw.githubusercontent.com/jonaienq/cawk/main/install.sh | sh
-curl -fsSL https://raw.githubusercontent.com/jonaienq/cdu/main/install.sh | sh
 curl -fsSL https://raw.githubusercontent.com/jonaienq/agentic/main/install.sh | sh
+
+# Or install a subset:
+TOOLS="cfd crg cjq cawk cdu" curl -fsSL https://raw.githubusercontent.com/jonaienq/agentic/main/install.sh | sh
 ```
 
-## Tools
+## Included Tools
 
-| Tool | Drop-in for | Stripped Size (macOS arm64) | Repository |
-|---|---|---:|---|
-| **`cfd`** | `fd` / `bfd` | ~184 KiB | [jonaienq/cfd](https://github.com/jonaienq/cfd) |
-| **`crg`** | `rg` / `bgrep` | ~344 KiB | [jonaienq/crg](https://github.com/jonaienq/crg) |
-| **`cjq`** | `jq` / `bjq` | ~377 KiB | [jonaienq/cjq](https://github.com/jonaienq/cjq) |
-| **`cawk`** | `awk` / `bawk` | ~262 KiB | [jonaienq/cawk](https://github.com/jonaienq/cawk) |
-| **`cdu`** | `du` / `bdu` | ~198 KiB | [jonaienq/cdu](https://github.com/jonaienq/cdu) |
-| **`agentic`** | `cyq`, `cflock`, `csd`, `cjsonl`, `ctypos`, `cwt` | ~580 KiB (all 6) | [jonaienq/agentic](https://github.com/jonaienq/agentic) |
+| Tool | Drop-in / Purpose | Stripped Size (macOS arm64) |
+|---|---|---:|
+| **`cfd`** | Parallel file finder (`fd` / `bfd` / `find`) | 167 KiB |
+| **`crg`** | Parallel regex search (`rg` / `bgrep` / `grep`) | 263 KiB |
+| **`cjq`** | Fast JSON processor (`jq` / `bjq`) | 393 KiB |
+| **`cawk`** | Fast AWK bytecode VM (`awk` / `bawk`) | 262 KiB |
+| **`cdu`** | Parallel disk usage analyzer (`du` / `bdu` / `ncdu`) | 197 KiB |
+| **`cyq`** | YAML 1.2 + TOML 1.0 + JSON query, edit & convert | 180 KiB |
+| **`cflock`** | Portable macOS + Linux `flock(2)` with JSON metadata | 34 KiB |
+| **`csd`** | Parallel SIMD + lazy PCRE2 search-and-replace with diff preview | 84 KiB |
+| **`cjsonl`** | Zero-DOM streaming JSONL slicer & exact `p50`–`p999` stats | 84 KiB |
+| **`ctypos`** | `_typos.toml`-compatible parallel typo checker | 132 KiB |
+| **`cwt`** | Zero-subprocess parallel git worktree & disk scanner | 67 KiB |
+| **`csed`** | Fast streaming `sed` with SIMD fast paths | 99 KiB |
+| **`csort`** | Parallel radix + introsort `sort` with external merge spill | 83 KiB |
+| **`cuniq`** | SIMD streaming `uniq` + `--unsorted` & `--top N` | 51 KiB |
+| **`cwc`** | Memory-bandwidth SIMD + parallel `wc` | 50 KiB |
 
 ## License
 
