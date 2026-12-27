@@ -1,24 +1,24 @@
 class Agentic < Formula
   desc "Unified 15-tool C23 CLI suite for fast agentic workflows"
   homepage "https://github.com/jonaienq/agentic"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/jonaienq/agentic/releases/download/v#{version}/agentic-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "480b78b25ac4dfc7a7f9d7b040c7206bc9d796850c97e14f456ce2fd901d99ce"
+      sha256 "22f529826d45630e0bfcaf75f4355c2a179ab1324b13a4d7114c29b066b8d657"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/jonaienq/agentic/releases/download/v#{version}/agentic-v#{version}-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a2de15893c4ac5a15d2e5f9713bec96046a30051920353c5e11822f53f16003b"
+      sha256 "02a69549bd6259e4afa32eff3973170b3248d418d2fa78f72d6093e2dc1ab888"
     end
     on_arm do
       url "https://github.com/jonaienq/agentic/releases/download/v#{version}/agentic-v#{version}-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "be3a26e45e75d2203e9e07caf6c4b70bd187dd56d826b3a3d46465955d6a0954"
+      sha256 "08d60353649f52ede7d8eb9167b23c5aea72a8f6201be0799b6f2b2e569b3271"
     end
   end
 
